@@ -1,0 +1,51 @@
+                        Data Storage: 
+ aisa kuch yahan par hum saare users ki informations store kar skte hain.
+
+ file.txt :- Inefficient because hum wahan sirf text store kar skte hai, naa toh images, audios yaan big files.
+
+ Database :- Efficient way of storing data, we can easily store any type of data.
+
+                        TYPES OF DATABASES:
+
+1. SQL - data ko ak type mein rakhna -- tables
+2. NOSQL(Not only SQL)  - isme tables mein data store nahi hota --- objects
+
+We're going to study NOSQL Database which is MongoDB
+
+
+                        Why MongoDB?
+
+In order to store data kyunki saksham ka data, sam ka data, 3years purana data, kitne time par kra tha msg yeh sab bhe toh chaiye.
+
+Terminologies - collections, documents, schemas, keys, models.
+
+
+                    Chain:- Database -> Collections -> Document
+
+
+Important :- How many server are there in Backend?
+Answer. There are two servers in backend :- 1. Application Server + 2. DataBase Servers
+
+That's why Backend includes both Node.js and MongoDb. It's not a seperate concept, most of the students says that we have to study backend and database, No actually database is also a part of Backend.
+
+Collections:- In MongoDB, a collection is a group of related documents stored within a single database.
+Example :- We have a store where we have multiple companies data, Invison A,B,C,D, etc. Now the company A may stores data of sales collections, customer collections, product collections, So main motive is to say the type of data is like collection, we are storing data as collection.
+
+// A collection named "students" might contain:
+{
+  name: "Alice",
+  age: 20,
+  course: "Computer Science"
+}
+
+Document:- In MongoDB, a document is the basic unit of data, similar to a row in relational databases. It is stored in BSON (Binary JSON) format and consists of key-value pairs.
+
+Example :- We have a database and we are storing data of multiple users, like U1, U2, U3 etc. But we want to access the data of U2 only. So, here U2 acts as document
+
+                    Let's discuss a bit about Code also
+
+Code                         Database
+------------------------------------------------------------------
+mongoose.connect   ->          database created
+model create       ->          collection
+Create code        ->          document
